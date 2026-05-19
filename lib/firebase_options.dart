@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAxCcRxlrTaU-2K_265CJhQOOpw7KlfRUc',
+    apiKey: '**************************************',
     appId: '1:605686459900:web:45bbea716a0f69ef8ed679',
     messagingSenderId: '605686459900',
     projectId: 'e-samsar-d9c65',
@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCIjyk0LdrBFDuF4Ha0BCDxME07m68FASU',
+    apiKey: '**************************************',
     appId: '1:605686459900:android:e2237605f3605e938ed679',
     messagingSenderId: '605686459900',
     projectId: 'e-samsar-d9c65',
@@ -59,7 +59,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyApTVfCwJrI0Fwd3Gm8LerYeT_5IlS37uk',
+    apiKey: '**************************************',
     appId: '1:605686459900:ios:5848727c42e839fe8ed679',
     messagingSenderId: '605686459900',
     projectId: 'e-samsar-d9c65',
@@ -68,7 +68,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyApTVfCwJrI0Fwd3Gm8LerYeT_5IlS37uk',
+    apiKey: '**************************************',
     appId: '1:605686459900:ios:5848727c42e839fe8ed679',
     messagingSenderId: '605686459900',
     projectId: 'e-samsar-d9c65',
@@ -77,7 +77,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAxCcRxlrTaU-2K_265CJhQOOpw7KlfRUc',
+    apiKey: '**************************************',
     appId: '1:605686459900:web:15745bdea720e0cb8ed679',
     messagingSenderId: '605686459900',
     projectId: 'e-samsar-d9c65',
