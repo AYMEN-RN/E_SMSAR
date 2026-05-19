@@ -1,17 +1,19 @@
-# e_samsar
+# E-Samsar 🚛
+**Plateforme Mobile de Mise en Relation Logistique au Maroc**
 
-A new Flutter project.
+## 📝 Description
+E-Samsar est une application mobile développée avec Flutter et Firebase visant à digitaliser le courtage traditionnel de transport de marchandises. Elle permet aux expéditeurs de publier des offres et aux chauffeurs de trouver du fret en temps réel.
 
-## Getting Started
+## 🚀 Fonctionnalités
+- **Authentification :** Gestion des rôles (Chauffeur / Expéditeur).
+- **Dashboard Expéditeur :** Statistiques dynamiques, gestion des annonces (Ajout, Statut, Suppression).
+- **Marketplace Chauffeur :** Flux d'annonces en temps réel avec filtrage par ville.
+- **Mise en relation :** Appel téléphonique direct via l'interface.
 
-This project is a starting point for a Flutter application.
+## 🛠️ Stack Technique
+- **Framework :** Flutter (Dart)
+- **Backend :** Firebase (Firestore & Auth)
+- **Design :** Figma
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 👤 Auteur
+- **Aymen Riani** - ENSET 2025/2026
